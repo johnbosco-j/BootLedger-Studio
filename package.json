@@ -1,0 +1,1 @@
+{"name":"bootledger-studio","type":"module","private":true,"version":"1.0.0","license":"Apache-2.0","scripts":{"build":"python3 scripts/build.py","start":"node scripts/local.mjs","test":"node --test tests/*.test.mjs && node model/test.mjs && node model/evaluate.mjs"}}

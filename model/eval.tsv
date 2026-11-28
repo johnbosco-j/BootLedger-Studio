@@ -1,0 +1,33 @@
+verdict	Why is the release on hold?
+verdict	What blocked this candidate?
+verdict	What explains the rejection?
+verdict	Summarize the release decision
+verdict	Did this build pass review?
+repair	What repair can I apply?
+repair	How should I correct the startup script?
+repair	Which edits would fix the error?
+repair	Suggest the next action
+repair	How can the team resolve this finding?
+evidence	Which source line triggered the finding?
+evidence	Trace the failure to a path
+evidence	Where is the device provider launched?
+evidence	Find the exact command location
+evidence	Show the supporting evidence for this result
+size	Why has the image grown in size?
+size	What changed the memory footprint?
+size	Which files consume most of the budget?
+size	How much headroom remains in bytes?
+size	How large was the increase from baseline?
+scope	Does a green result guarantee hardware will boot?
+scope	What are the limitations of static review?
+scope	Were timings measured on the target?
+scope	Which assumptions still need validation?
+scope	What do these checks actually cover?
+unknown	How do I brew espresso?
+unknown	Who won the football game last night?
+unknown	Write a haiku about the sea
+unknown	Translate hello into Tamil
+unknown	Recommend an Italian restaurant
+unknown	Draw a picture of a cat
+unknown	What is the weather tomorrow?
+unknown	Calculate my income tax

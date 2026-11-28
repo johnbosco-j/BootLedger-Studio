@@ -1,0 +1,8 @@
+[+script] .script = {
+    display_msg Starting controller services
+    waitfor /dev/ser1 2.0
+    devc-ser8250 -e -b115200
+    devb-nvme cam pnp
+    waitfor /dev/hd0 3
+    reopen /dev/ser1
+}

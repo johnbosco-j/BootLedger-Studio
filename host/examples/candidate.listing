@@ -1,0 +1,10 @@
+Offset Size Name
+0 60 Image-header mountpoint=/
+60 150 Image-directory
+---- ---- Root-dirent
+400 1000 opt/controller/profiles/v2.cfg
+1400 3000 opt/controller/calibration.tbl
+4400 800 opt/controller/legend.txt
+4c00 10000 opt/controller/diagnostics.pack
+---- f opt/controller/active.cfg -> profiles/v1.cfg
+Checksums: image=0x4b6915ee

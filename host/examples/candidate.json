@@ -1,0 +1,99 @@
+{
+  "passed": false,
+  "scope": "/opt/controller",
+  "budget": 24576,
+  "before": 18432,
+  "after": 83968,
+  "projected": 18432,
+  "moves": [
+    {
+      "path": "/opt/controller/diagnostics.pack",
+      "bytes": 65536
+    }
+  ],
+  "checks": [
+    {
+      "required": "/opt/controller/active.cfg",
+      "before": {
+        "state": "file",
+        "path": "/opt/controller/profiles/v1.cfg",
+        "links": [
+          [
+            "/opt/controller/active.cfg",
+            "profiles/v1.cfg"
+          ]
+        ]
+      },
+      "after": {
+        "state": "missing",
+        "path": "/opt/controller/profiles/v1.cfg",
+        "links": [
+          [
+            "/opt/controller/active.cfg",
+            "profiles/v1.cfg"
+          ]
+        ]
+      }
+    },
+    {
+      "required": "/opt/controller/calibration.tbl",
+      "before": {
+        "state": "file",
+        "path": "/opt/controller/calibration.tbl",
+        "links": []
+      },
+      "after": {
+        "state": "file",
+        "path": "/opt/controller/calibration.tbl",
+        "links": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "path": "/opt/controller/diagnostics.pack",
+      "before": null,
+      "after": {
+        "kind": "file",
+        "size": 65536,
+        "target": ""
+      },
+      "delta": 65536,
+      "scoped": true
+    },
+    {
+      "path": "/opt/controller/profiles/v1.cfg",
+      "before": {
+        "kind": "file",
+        "size": 4096,
+        "target": ""
+      },
+      "after": null,
+      "delta": -4096,
+      "scoped": true
+    },
+    {
+      "path": "/opt/controller/profiles/v2.cfg",
+      "before": null,
+      "after": {
+        "kind": "file",
+        "size": 4096,
+        "target": ""
+      },
+      "delta": 4096,
+      "scoped": true
+    }
+  ],
+  "label": "Training fixture / candidate",
+  "inputs": [
+    {
+      "name": "baseline.listing",
+      "listing_sha256": "32918620525175d6a40af736d8eadb3b637f118e64c1c74693dffb949bbb8614"
+    },
+    {
+      "name": "candidate.listing",
+      "listing_sha256": "5a6062ab9f81b6e6761b3355901519dcfb754943340fcba2ecbe0df75ebb84b5"
+    }
+  ],
+  "mode": "saved listing"
+}

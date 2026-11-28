@@ -1,0 +1,68 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "device": "/dev/ser1",
+      "provider": "devc-ser8250",
+      "launch": 4,
+      "line": 3,
+      "command": "waitfor",
+      "timeout": "2.0",
+      "state": "wait precedes provider"
+    },
+    {
+      "device": "/dev/ser1",
+      "provider": "devc-ser8250",
+      "launch": 4,
+      "line": 7,
+      "command": "reopen",
+      "timeout": "5.0",
+      "state": "ordered"
+    },
+    {
+      "device": "/dev/hd0",
+      "provider": "devb-nvme",
+      "launch": 5,
+      "line": 6,
+      "command": "waitfor",
+      "timeout": "3",
+      "state": "ordered"
+    }
+  ],
+  "preview": {
+    "passed": true,
+    "checks": [
+      {
+        "device": "/dev/ser1",
+        "provider": "devc-ser8250",
+        "launch": 3,
+        "line": 4,
+        "command": "waitfor",
+        "timeout": "2.0",
+        "state": "ordered"
+      },
+      {
+        "device": "/dev/ser1",
+        "provider": "devc-ser8250",
+        "launch": 3,
+        "line": 7,
+        "command": "reopen",
+        "timeout": "5.0",
+        "state": "ordered"
+      },
+      {
+        "device": "/dev/hd0",
+        "provider": "devb-nvme",
+        "launch": 5,
+        "line": 6,
+        "command": "waitfor",
+        "timeout": "3",
+        "state": "ordered"
+      }
+    ],
+    "diff": "--- candidate\n+++ preview\n@@ -2,0 +3 @@\n+    devc-ser8250 -e -b115200\n@@ -4 +4,0 @@\n-    devc-ser8250 -e -b115200\n"
+  },
+  "file": "out-of-order.build",
+  "source_sha256": "e66001d5cd70b40d2f4594d870afa14e095a5974cb289cca6f581bb664f63d98",
+  "contract_sha256": "38c226d8d9bc65957a6b3506890fb58d0104fa9ebfd97a5bd3bb7a378047947a"
+}

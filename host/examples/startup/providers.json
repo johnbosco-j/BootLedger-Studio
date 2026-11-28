@@ -1,0 +1,4 @@
+{
+  "/dev/ser1": "devc-ser8250",
+  "/dev/hd0": "devb-nvme"
+}

@@ -1,0 +1,7 @@
+[mount=/]
+[prefix=""]
+/opt/controller/profiles/v2.cfg=./payload/v2.cfg
+/opt/controller/calibration.tbl=./payload/calibration.tbl
+/opt/controller/legend.txt=./payload/legend.txt
+/opt/controller/diagnostics.pack=./payload/diagnostics.pack
+[type=link] /opt/controller/active.cfg=profiles/v1.cfg

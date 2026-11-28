@@ -1,0 +1,79 @@
+{
+  "source": "https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.user_guide/topic/examples_buildfile.html",
+  "mode": "static analysis of published sample",
+  "providers": {
+    "/dev/ser1": "devc-ser8250",
+    "/dev/hd0": "devb-nvme",
+    "/dev/usb/io-usb-otg": "io-usb-otg",
+    "/dev/fs9p0": "devf-ram"
+  },
+  "original": [
+    {
+      "device": "/dev/ser1",
+      "provider": "devc-ser8250",
+      "launch": 43,
+      "line": 44,
+      "command": "waitfor",
+      "timeout": "5.0",
+      "state": "ordered"
+    },
+    {
+      "device": "/dev/ser1",
+      "provider": "devc-ser8250",
+      "launch": 43,
+      "line": 82,
+      "command": "reopen",
+      "timeout": "5.0",
+      "state": "ordered"
+    },
+    {
+      "device": "/dev/hd0",
+      "provider": "devb-nvme",
+      "launch": 50,
+      "line": 51,
+      "command": "waitfor",
+      "timeout": "5.0",
+      "state": "ordered"
+    },
+    {
+      "device": "/dev/usb/io-usb-otg",
+      "provider": "io-usb-otg",
+      "launch": 57,
+      "line": 58,
+      "command": "waitfor",
+      "timeout": "5.0",
+      "state": "ordered"
+    },
+    {
+      "device": "/dev/fs9p0",
+      "provider": "devf-ram",
+      "launch": 64,
+      "line": 65,
+      "command": "waitfor",
+      "timeout": "5.0",
+      "state": "ordered"
+    }
+  ],
+  "mutations": [
+    {
+      "reversed_pair": "/dev/ser1",
+      "decision": "hold",
+      "preview_decision": "pass"
+    },
+    {
+      "reversed_pair": "/dev/hd0",
+      "decision": "hold",
+      "preview_decision": "pass"
+    },
+    {
+      "reversed_pair": "/dev/usb/io-usb-otg",
+      "decision": "hold",
+      "preview_decision": "pass"
+    },
+    {
+      "reversed_pair": "/dev/fs9p0",
+      "decision": "hold",
+      "preview_decision": "pass"
+    }
+  ]
+}

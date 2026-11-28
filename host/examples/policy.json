@@ -1,0 +1,12 @@
+{
+  "scope": "/opt/controller",
+  "max_payload_bytes": 24576,
+  "required_files": [
+    "/opt/controller/active.cfg",
+    "/opt/controller/calibration.tbl"
+  ],
+  "deferrable_files": [
+    "/opt/controller/diagnostics.pack",
+    "/opt/controller/calibration.tbl"
+  ]
+}

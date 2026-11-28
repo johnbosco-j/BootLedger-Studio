@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "scope": "/opt/controller",
+  "budget": 24576,
+  "before": 18432,
+  "after": 18432,
+  "projected": 18432,
+  "moves": [],
+  "checks": [
+    {
+      "required": "/opt/controller/active.cfg",
+      "before": {
+        "state": "file",
+        "path": "/opt/controller/profiles/v1.cfg",
+        "links": [
+          [
+            "/opt/controller/active.cfg",
+            "profiles/v1.cfg"
+          ]
+        ]
+      },
+      "after": {
+        "state": "file",
+        "path": "/opt/controller/profiles/v2.cfg",
+        "links": [
+          [
+            "/opt/controller/active.cfg",
+            "profiles/v2.cfg"
+          ]
+        ]
+      }
+    },
+    {
+      "required": "/opt/controller/calibration.tbl",
+      "before": {
+        "state": "file",
+        "path": "/opt/controller/calibration.tbl",
+        "links": []
+      },
+      "after": {
+        "state": "file",
+        "path": "/opt/controller/calibration.tbl",
+        "links": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "path": "/opt/controller/profiles/v1.cfg",
+      "before": {
+        "kind": "file",
+        "size": 4096,
+        "target": ""
+      },
+      "after": null,
+      "delta": -4096,
+      "scoped": true
+    },
+    {
+      "path": "/opt/controller/profiles/v2.cfg",
+      "before": null,
+      "after": {
+        "kind": "file",
+        "size": 4096,
+        "target": ""
+      },
+      "delta": 4096,
+      "scoped": true
+    },
+    {
+      "path": "/opt/controller/active.cfg",
+      "before": {
+        "kind": "link",
+        "size": 0,
+        "target": "profiles/v1.cfg"
+      },
+      "after": {
+        "kind": "link",
+        "size": 0,
+        "target": "profiles/v2.cfg"
+      },
+      "delta": 0,
+      "scoped": true
+    }
+  ],
+  "label": "Training fixture / repaired",
+  "inputs": [
+    {
+      "name": "baseline.listing",
+      "listing_sha256": "32918620525175d6a40af736d8eadb3b637f118e64c1c74693dffb949bbb8614"
+    },
+    {
+      "name": "repaired.listing",
+      "listing_sha256": "93b539b45c343ba69e4300fd631c7abceea2c5ba4b40a8f2e13da82982ac5741"
+    }
+  ],
+  "mode": "saved listing"
+}

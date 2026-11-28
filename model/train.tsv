@@ -1,0 +1,70 @@
+verdict	Why does my build fail?
+verdict	Why is readiness blocked?
+verdict	Why did this review return HOLD?
+verdict	Explain the status of this release
+verdict	What went wrong with startup?
+verdict	What is preventing the image from passing review?
+verdict	Give me a diagnosis
+verdict	Is this release ready?
+verdict	Why was my candidate rejected?
+verdict	What caused the gate to fail?
+verdict	Which check is blocking approval?
+verdict	What is the main blocker?
+verdict	Summarize this result
+verdict	Why did this image pass?
+repair	How can I fix this?
+repair	What should I change?
+repair	Recommend my next step
+repair	Where do I start fixing the problem?
+repair	How can we repair the buildfile order?
+repair	How do I resolve the blocker?
+repair	Suggest a correction
+repair	What action can get the release to pass?
+repair	Can I download a repaired buildfile?
+repair	Which dependency should I move?
+repair	Give me steps to remediate the findings
+repair	How do we unblock this?
+repair	What must I edit or replace?
+repair	How do I check my proposed fix?
+evidence	Show me the evidence
+evidence	Where is the proof?
+evidence	Which line is the provider on?
+evidence	List the source locations
+evidence	Can I see the launch and wait line numbers?
+evidence	Which exact path failed?
+evidence	Trace this decision to the source
+evidence	Where in the buildfile is the failing command?
+evidence	Show the location in the artifact
+evidence	Point me to the offending device
+evidence	Which device or executable is involved?
+evidence	Where can I inspect the listing entry?
+evidence	Identify the lines that produced this result
+evidence	Which required file is missing?
+size	Which file grew?
+size	What used the byte budget?
+size	Explain the size change
+size	What is the largest contributor to growth?
+size	How much space is left?
+size	How many bytes did the image gain?
+size	Did we go over budget?
+size	Show my remaining headroom
+size	Rank files by size increase
+size	What caused the footprint regression?
+size	Compare the baseline and candidate sizes
+size	What is the biggest added payload?
+size	Which files got smaller?
+size	How far above the limit is the candidate?
+scope	What does PASS cover?
+scope	What does this check guarantee?
+scope	Can this prove runtime timing?
+scope	Does BootLedger run the actual target?
+scope	What are the limitations?
+scope	What did this analysis verify?
+scope	What uncertainties remain?
+scope	Did you measure boot time on hardware?
+scope	Which assumptions does the tool make?
+scope	What is excluded from this review?
+scope	Does this confirm hardware readiness?
+scope	Can static analysis guarantee a successful boot?
+scope	How do I interpret the limits of this verdict?
+scope	Can I trust this as target validation?

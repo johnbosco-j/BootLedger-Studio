@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BootLedger · out-of-order.build</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4ec;color:#173c32;font:16px/1.5 system-ui,sans-serif}header{background:#103d32;color:white;padding:18px 6%;font-size:25px;font-weight:720}main{max-width:1150px;margin:auto;padding:32px 20px}h1{font-size:clamp(36px,5vw,60px);letter-spacing:-.065em;line-height:1.1;margin:10px 0 26px}mark{border-radius:4px;padding:0 8px}.Hold{background:#ffdbc4;color:#863e23}.Pass{background:#c0e9d4;color:#075139}.eyebrow,small,code,pre{font:14px/1.5 ui-monospace,monospace}small{display:block}table{border-collapse:collapse;width:100%;background:#fffef8;text-align:left}td,th{padding:13px 10px;border-bottom:1px solid #ccd6cb}.scroll{overflow:auto}summary{cursor:pointer;font-weight:650}details{margin:20px 0;padding:16px;border:1px solid #b7c8bd}.preview{background:#fffef8}pre{overflow:auto;background:#163a30;color:#eff4ea;padding:18px}code{overflow-wrap:anywhere}p{max-width:75ch}</style>
+<header>BootLedger</header><main><section><p class="eyebrow">out-of-order.build</p><h1>Startup order <mark class="Hold">Hold</mark></h1>
+<div class="scroll"><table><thead><tr><th>Required device</th><th>Provider launch</th><th>Readiness check</th><th>Timeout setting</th><th>Finding</th></tr></thead><tbody><tr><th>/dev/ser1</th><td>Line 4<small>devc-ser8250</small></td><td>Line 3 · waitfor</td><td>2.0 s</td><td>wait precedes provider</td></tr><tr><th>/dev/ser1</th><td>Line 4<small>devc-ser8250</small></td><td>Line 7 · reopen</td><td>5.0 s</td><td>ordered</td></tr><tr><th>/dev/hd0</th><td>Line 5<small>devb-nvme</small></td><td>Line 6 · waitfor</td><td>3 s</td><td>ordered</td></tr></tbody></table></div></section><details class="preview"><summary>Inspect proposed repair</summary>
+<p>Move the adjacent wait below its provider. BootLedger rechecked the edited text in memory.</p><pre>--- candidate
++++ preview
+@@ -2,0 +3 @@
++    devc-ser8250 -e -b115200
+@@ -4 +4,0 @@
+-    devc-ser8250 -e -b115200
+</pre>
+<section><p class="eyebrow">Repair preview</p><h1>Startup order <mark class="Pass">Pass</mark></h1>
+<div class="scroll"><table><thead><tr><th>Required device</th><th>Provider launch</th><th>Readiness check</th><th>Timeout setting</th><th>Finding</th></tr></thead><tbody><tr><th>/dev/ser1</th><td>Line 3<small>devc-ser8250</small></td><td>Line 4 · waitfor</td><td>2.0 s</td><td>ordered</td></tr><tr><th>/dev/ser1</th><td>Line 3<small>devc-ser8250</small></td><td>Line 7 · reopen</td><td>5.0 s</td><td>ordered</td></tr><tr><th>/dev/hd0</th><td>Line 5<small>devb-nvme</small></td><td>Line 6 · waitfor</td><td>3 s</td><td>ordered</td></tr></tbody></table></div></section></details>
+<p>Each row checks whether a declared driver appears before its device readiness check in this script. The timeout is a configuration value. Device availability and boot latency require a target run.</p>
+<details><summary>Review evidence</summary><p>Buildfile SHA-256<br><code>e66001d5cd70b40d2f4594d870afa14e095a5974cb289cca6f581bb664f63d98</code></p><p>Provider contract SHA-256<br><code>38c226d8d9bc65957a6b3506890fb58d0104fa9ebfd97a5bd3bb7a378047947a</code></p></details></main></html>
