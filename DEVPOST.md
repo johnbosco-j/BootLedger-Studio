@@ -12,4 +12,4 @@ Open the workbench and replace its editable example with your own mkifs buildfil
 
 **Reproduce** Follow README.md for Node 24, Python 3.9+, QNX SDP 8.0, the local SQLite service and SDK workflow. The browser field guide invites a judge to reproduce a failure and corrected pass.
 
-**Demo recording sequence** Show an independent buildfile and device contract. Run the check and inspect the exact wait and launch lines. Recheck the repair and export. Switch to image comparison, point out a dangling alias and growth. Finish by showing the same decision in CI and a shared receipt. Keep the public YouTube recording below three minutes. Record the actual host product.
+**Watch and reproduce** [Public walkthrough](https://youtu.be/RqiNn9S4244) · [Live workbench](https://bootledger-studio.gladlatch1.chatgpt.site) · [Codelab](https://bootledger-studio.gladlatch1.chatgpt.site/guide) · [Public repository](https://github.com/johnbosco-j/BootLedger-Studio).

@@ -2,6 +2,8 @@
 
 A QNX 8.0 release review workbench for embedded developers. Inspect an expanded startup buildfile, compare image inventories, review a source-line repair and share an expiring receipt with a teammate. Use the same analysis from CI. The browser runs locally on user inputs. The optional remote API evaluates inputs on the server.
 
+[Open Studio](https://bootledger-studio.gladlatch1.chatgpt.site) · [Watch the 1:52 walkthrough](https://youtu.be/RqiNn9S4244) · [Follow the codelab](https://bootledger-studio.gladlatch1.chatgpt.site/guide)
+
 ## Run the complete service locally
 
 Use Node 24+, Python 3.9+ and a modern browser. No npm packages, API keys or cloud accounts are required.

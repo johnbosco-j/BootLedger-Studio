@@ -39,9 +39,9 @@ The byte policy covers regular-file payload under a directory boundary. It exclu
 
 [Five-minute codelab](docs/CODELAB.md) · [Devpost draft and release plan](docs/SUBMISSION.md). Apache-2.0 license.
 
-For a one-command SDK check, use `sh examples/sdk-check.sh` on the licensed Linux host. It retains the listings, images and reports in a new temporary directory and verifies totals and required-path states. The narrated host demo is [BootLedger-Demo.mp4](docs/BootLedger-Demo.mp4).
+For a one-command SDK check, use `sh examples/sdk-check.sh` on the licensed Linux host. It retains the listings, images and reports in a new temporary directory and verifies totals and required-path states. The narrated host demo is [BootLedger Studio on YouTube](https://youtu.be/RqiNn9S4244).
 
-The included GitHub Actions workflow exercises the host release gate and attaches both fixture reports. A missing or non-directory candidate scope is a policy error (exit 2), including when the required-file list is empty. A successful SDK check also writes host details and a manifest of SHA-256 hashes for the buildfiles, images, captured listings and reports.
+The included GitHub Actions workflow exercises the host and Studio tests. A missing or non-directory candidate scope is a policy error (exit 2), including when the required-file list is empty. A successful SDK check also writes host details and a manifest of SHA-256 hashes for the buildfiles, images, captured listings and reports.
 
 ## Startup-order review
 
