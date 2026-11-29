@@ -1,0 +1,11 @@
+{
+  "framework": null,
+  "installCommand": "echo No dependencies",
+  "buildCommand": "python3 scripts/build.py --vercel",
+  "outputDirectory": "public",
+  "rewrites": [
+    {"source": "/api/:path*", "destination": "https://bootledger-studio.gladlatch1.chatgpt.site/api/:path*"},
+    {"source": "/", "has": [{"type": "query", "key": "receipt"}], "destination": "/receipt.html"},
+    {"source": "/guide", "destination": "/guide.html"}
+  ]
+}

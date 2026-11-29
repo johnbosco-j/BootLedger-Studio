@@ -40,3 +40,9 @@ dist=root/'dist'
 (dist/'server/index.js').write_text('const assets='+json.dumps(assets)+';\n'+'\n'.join(modules)+'\n'+read('server/router.mjs'))
 (dist/'source.zip').write_bytes(source.getvalue())
 print('Packaged',len(assets),'routes and',len(source.getvalue()),'bytes of source.')
+
+if '--vercel' in __import__('sys').argv:
+    import shutil
+    public = root / 'public'
+    shutil.copytree(root / 'src', public, dirs_exist_ok=True)
+    shutil.copyfile(dist / 'source.zip', public / 'source.zip')
