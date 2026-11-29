@@ -97,12 +97,4 @@ $('share').onclick=async()=>{
     $('shared').replaceChildren(a,document.createTextNode(' '),copy);
   }catch(err){if(ticket===revision){$('shared').textContent=err.message;$('share').disabled=false}}
 };
-async function readReceipt(id){
-  const panel=$('receiptView');panel.hidden=false;panel.textContent='Loading shared receipt…';
-  try{if(!/^[a-f0-9]{32}$/.test(id))throw Error('Invalid receipt link.');
-    const resp=await fetch('/api/receipts/'+id);const data=await resp.json();if(!resp.ok)throw Error(data.error);
-    panel.replaceChildren(el('div','Shared release receipt','eyebrow'),el('h2',data.verdict+' · '+(data.mode==='image'?'Image comparison':'Startup sequence')),
-      el('p',num(data.checks)+' checks · '+num(data.issues)+' issues · '+new Date(data.created*1000).toLocaleString()),el('code','Input fingerprint '+data.fingerprint),el('p','This author-shared summary expires after 30 days. Match the fingerprint against the exported report.'));
-  }catch(err){panel.textContent=err.message}
-}
-select('startup');const shared=new URL(location.href).searchParams.get('receipt');if(shared)readReceipt(shared);
+select('startup');

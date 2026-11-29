@@ -41,3 +41,10 @@ test('Worker handles routes, bounded API and persisted receipts',async()=>{
     assert.equal((await worker.fetch(req('/api/receipts/'+saved.id),{DB})).status,404);
   }finally{DB.close();rmSync(folder,{recursive:true,force:true})}
 });
+test('Shared receipt URLs have a dedicated page and never mount an example inspection',async()=>{
+  const response=await worker.fetch(req('/?receipt='+'7'.repeat(32)),{});
+  assert.equal(response.status,200);
+  const html=await response.text();
+  assert.match(html,/src="\/receipt.mjs"/);
+  assert.doesNotMatch(html,/id="buildfile"|src="\/app.mjs"/);
+});

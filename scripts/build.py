@@ -10,7 +10,7 @@ def read(name):
     return (root / name).read_text()
 
 def files():
-    for folder in ('src', 'server', 'model', 'scripts', 'tests', 'drizzle', 'host'):
+    for folder in ('src', 'server', 'model', 'scripts', 'tests', 'drizzle', 'host', '.github/workflows'):
         for path in sorted((root / folder).rglob('*')):
             if path.is_file() and '__pycache__' not in path.parts and path.name not in ('.DS_Store',) and path.suffix != '.pyc':
                 yield path
