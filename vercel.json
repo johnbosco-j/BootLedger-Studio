@@ -4,8 +4,35 @@
   "buildCommand": "python3 scripts/build.py --vercel",
   "outputDirectory": "public",
   "rewrites": [
-    {"source": "/api/:path*", "destination": "https://bootledger-studio.gladlatch1.chatgpt.site/api/:path*"},
-    {"source": "/", "has": [{"type": "query", "key": "receipt"}], "destination": "/receipt.html"},
-    {"source": "/guide", "destination": "/guide.html"}
+    {
+      "source": "/api/v1/inspect",
+      "destination": "/api/service?route=v1/inspect"
+    },
+    {
+      "source": "/api/health",
+      "destination": "/api/service?route=health"
+    },
+    {
+      "source": "/api/receipts",
+      "destination": "/api/service?route=receipts"
+    },
+    {
+      "source": "/api/receipts/:id",
+      "destination": "/api/service?route=receipts/:id"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "receipt"
+        }
+      ],
+      "destination": "/receipt.html"
+    },
+    {
+      "source": "/guide",
+      "destination": "/guide.html"
+    }
   ]
 }
